@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scene-graph-diff"
+version = "0.1.0"
+description = "Structural diff and regression guard for declarative 3D scene graphs and shot manifests."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[project.scripts]
+scene-graph-diff = "scene_graph_diff.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["scene_graph_diff*"]
